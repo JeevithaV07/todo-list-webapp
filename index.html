@@ -8,5 +8,21 @@
   <input type="text" id="taskInput" placeholder="Enter a task">
   <button onclick="addTask()">Add</button>
   <ul id="taskList"></ul>
+  <script>
+    function addTask()
+    {
+      let input=document.getElementById("taskInput");
+      let task=input.value;
+      if(task==="")
+      {
+        alert("Please enter a task");
+        return;
+      }
+      let li=document.createElement("li");
+      li.textContent=task;
+      document.getElementById("taskList").appendChild(li);
+      input.value="";
+    }
+  </script>
 </body>
 </html>
